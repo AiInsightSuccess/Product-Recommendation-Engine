@@ -2,7 +2,7 @@
 [![DOI](https://zenodo.org/badge/1450227047.svg)](https://doi.org/10.5281/zenodo.24060453)
 
 Free Python code and sample data from
-[AI Insights for Success](https://www.aiinsightsuccess.com/blank-2-1-1).
+[AI Insights for Success](https://www.aiinsightsuccess.com/solutions/product-recommendation).
 This repository contains a beginner-friendly Jupyter notebook, sample CSV files,
 and standalone Python code for building a product recommendation engine.
 
